@@ -1,0 +1,49 @@
+:root {
+  font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: #211d32;
+  background: #f5f6fa;
+  color-scheme: light;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+
+  --surface: #fff;
+  --line: #e3e5ee;
+  --muted: #5d6478;
+  --accent: #623ed1;
+  --accent-hover: #5130b7;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 20rem;
+  margin: 0;
+  line-height: 1.5;
+}
+
+h1, h2, h3, p {
+  margin: 0;
+}
+
+button, select {
+  font: inherit;
+}
+
+button:not([aria-disabled='true']), select:not(:disabled) {
+  cursor: pointer;
+}
+
+:where(button, select):focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.icon {
+  display: block;
+  flex: none;
+  width: 1.25rem;
+  height: 1.25rem;
+}
